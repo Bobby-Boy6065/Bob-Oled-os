@@ -163,4 +163,4 @@ Created as a DIY robotics and gaming project.
 
 This project is open-source. You may use, modify, and improve it under the terms of the license included in this repository.
 
-![Project]()
+![Project](https://github.com/Bobby-Boy6065/Bob-Oled-os/blob/main/Images/IMG_0444.png)
